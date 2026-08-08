@@ -1,0 +1,156 @@
+[
+  {
+    "voice_id": "626ca51acb2e496f8dcee8d7591fda3c",
+    "language": "Spanish",
+    "gender": "male",
+    "name": "Narrator Mateo ",
+    "preview_audio": "https://resource.heygen.ai/text_to_speech/jXkmUvnf3dqYfGsh62GxyJ.mp3",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "17852e18b7934ac8941cfcb6a3c05e05",
+    "language": "Spanish",
+    "gender": "male",
+    "name": "Juan Carlos",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/21e28514b7994f46b907b74914a3ca6e/17852e18b7934ac8941cfcb6a3c05e05/id=0e6a41cd-bb11-4a67-8995-53a458c70deb.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "1eca26cb214c4f66976339251282b341",
+    "language": "Spanish",
+    "gender": "female",
+    "name": "Camila Vega - Friendly 😊",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/21e28514b7994f46b907b74914a3ca6e/1eca26cb214c4f66976339251282b341/id=d1957b7e-a13c-4997-bd25-6987af79f2e9.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "246cdbf530954380a62109f3107fce0d",
+    "language": "Spanish",
+    "gender": "female",
+    "name": "Amelia",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/21e28514b7994f46b907b74914a3ca6e/246cdbf530954380a62109f3107fce0d/id=d48800fe-1d86-4677-8b2f-080eafb5c586.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "c0167ec52f1743fea0de680646cbfd55",
+    "language": "Spanish",
+    "gender": "male",
+    "name": "Diego Martinez - Excited 🤩",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/21e28514b7994f46b907b74914a3ca6e/c0167ec52f1743fea0de680646cbfd55/id=5bf644ca-bb1e-45a1-9599-55e5040e6041.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "c593e249943b4c8d8e6d4cadcc04e000",
+    "language": "Spanish",
+    "gender": "female",
+    "name": "Daniela ",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/21e28514b7994f46b907b74914a3ca6e/c593e249943b4c8d8e6d4cadcc04e000/id=b0611f9c-0578-4f6d-8232-126114ec5be5.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "cddb6172a34a4f83ae225892c4219d31",
+    "language": "Spanish",
+    "gender": "male",
+    "name": "Agustin ",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/21e28514b7994f46b907b74914a3ca6e/cddb6172a34a4f83ae225892c4219d31/id=1ffba1da-1e8e-4a4b-b740-f61c33325e18.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "0077225a877e457db4572ccaf245910b",
+    "language": "Spanish",
+    "gender": "male",
+    "name": "Narrator Mateo  - Excited 🤩",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/6825eafbb8004373baaa86a97bbb000d/0077225a877e457db4572ccaf245910b/id=f6c1a7a1-0ceb-432a-b2d4-851a030af1c8.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "ec36396594a24ed182d6849ba0ea94b1",
+    "language": "Spanish",
+    "gender": "male",
+    "name": "Mauricio ",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/21e28514b7994f46b907b74914a3ca6e/ec36396594a24ed182d6849ba0ea94b1/id=51c657b2-bb28-4ea0-9e10-b6f2cb8c5ec3.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "87bf17e8c82a4e1a966a5fbca3cab12c",
+    "language": "Spanish",
+    "gender": "male",
+    "name": "Diego Martinez - Broadcaster 🎙️",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/21e28514b7994f46b907b74914a3ca6e/87bf17e8c82a4e1a966a5fbca3cab12c/id=c82d9cc5-897e-4ca8-b180-738aa9c552ae.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "8f2c476e3d36461d9225592c36178977",
+    "language": "Spanish",
+    "gender": "male",
+    "name": "Juan Carlos ",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/21e28514b7994f46b907b74914a3ca6e/8f2c476e3d36461d9225592c36178977/id=40af1f07-2dbd-4dd0-bf02-17d6bf25de8f.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "6ce26db0cb6f4e7881b85452619f7f19",
+    "language": "Spanish",
+    "gender": "female",
+    "name": "Camila Vega",
+    "preview_audio": "https://resource.heygen.ai/text_to_speech/haT6KJcRgZptKUs4RhDisT.mp3",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "747e5085c2ed4546bd79934c440d8854",
+    "language": "Spanish",
+    "gender": "male",
+    "name": "Diego Martinez",
+    "preview_audio": "https://resource.heygen.ai/text_to_speech/Z3EmvaWwBD82xfmjYJDQGb.mp3",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  },
+  {
+    "voice_id": "e85822bd14e144e8b6fe73da2fb1085c",
+    "language": "Spanish",
+    "gender": "female",
+    "name": "Camila Vega - Excited 🤩",
+    "preview_audio": "https://resource2.heygen.ai/text_to_speech/21e28514b7994f46b907b74914a3ca6e/e85822bd14e144e8b6fe73da2fb1085c/id=92067423-6b07-409c-9dac-4926e5736111.wav",
+    "support_pause": false,
+    "emotion_support": false,
+    "support_interactive_avatar": false,
+    "support_locale": true
+  }
+]

@@ -1,0 +1,9 @@
+node_modules/
+.env
+.DS_Store
+
+# Regenerable catalog dump (~4 MB) — recreate with heygen_discover.py or the list_avatars tool
+avatars_full.json
+
+# Generated videos
+*.mp4
