@@ -342,11 +342,12 @@ export async function listVideos({ limit = 20 } = {}) {
     headers: headers(false),
   });
 
+  // video.list does not return duration or URLs — call checkVideo(video_id) for those.
   return (data.videos || []).map((v) => ({
     video_id: v.video_id,
     title: v.video_title || null,
     status: v.status,
-    duration_seconds: v.duration ?? null,
+    type: v.type,
     created_at: v.created_at ? new Date(v.created_at * 1000).toISOString() : null,
   }));
 }

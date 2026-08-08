@@ -339,7 +339,7 @@ tool(
 // --- Tool: list_videos ---
 tool(
   "list_videos",
-  "List recent videos in your HeyGen account with their video_id, title, status and duration. Useful to recover the video_id of something generated earlier.",
+  "List recent videos in your HeyGen account with their video_id, title, status and creation date. Useful to recover the video_id of something generated earlier — pass that ID to check_video to get its URL and duration.",
   {
     limit: z
       .number()
